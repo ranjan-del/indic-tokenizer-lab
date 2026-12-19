@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Indic Tokenizer Lab"
+type: software
+authors:
+  - name: "Indic Tokenizer Lab contributors"
+repository-code: "https://github.com/ranjan-del/indic-tokenizer-lab"
+url: "https://github.com/ranjan-del/indic-tokenizer-lab"
+abstract: >-
+  A research and benchmarking framework for Indic language tokenization,
+  exploring vocabulary efficiency, token fertility, multilingual segmentation,
+  code-mixed text, and the impact of tokenization on LLM inference, memory,
+  latency, and cost. The project is in its research and design phase and
+  contains no released software yet.
+keywords:
+  - tokenization
+  - indic-languages
+  - multilingual-nlp
+  - token-fertility
+  - code-mixing
+  - kv-cache
+  - benchmarking
